@@ -6,6 +6,7 @@ import com.example.purchasys.entity.Users;
 import jakarta.servlet.http.HttpServletRequest;
 
 public interface AuthService {
+    
     Users register(RegisterRequest request);
 
     Users login(LoginRequest request, HttpServletRequest httpRequest);
